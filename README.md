@@ -1,3 +1,1 @@
-# https://hayvune.bio.link
-
-yes.
+# ancient relic of me, i put miscellaneous stuff here.
